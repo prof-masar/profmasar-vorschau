@@ -1,0 +1,3 @@
+Plus Jakarta Sans (Variable, wght 200–800), Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans).
+Lizenz: SIL Open Font License 1.1 (https://openfontlicense.org). Selbst gehostet, auf Latein-Zeichen gekürzt (Subset).
+Caveat: SIL Open Font License 1.1, Copyright 2014 The Caveat Project Authors. Selbst gehostet.
